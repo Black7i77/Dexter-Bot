@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#09090b" />
+  <meta name="description" content="Dexter Bot is an offline-first Android automation bot with natural-language workflow creation." />
+  <title>Dexter Bot — Android Automation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav shell">
+    <a class="brand" href="#top" aria-label="Dexter Bot home">
+      <span class="brand-mark">D</span>
+      <span>DEXTER BOT</span>
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#source">Source</a>
+    </nav>
+    <a class="button button-small button-ghost" data-source-link href="#">GitHub</a>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Android automation, without the cloud</div>
+        <h1>Tell your phone<br><em>what to automate.</em></h1>
+        <p class="lead">Dexter Bot turns simple instructions into local Android workflows. Build charger, battery, schedule and device actions without sending your automation data to a remote AI service.</p>
+        <div class="cta-row">
+          <a class="button button-primary" data-apk-link href="#">Download APK <span>↓</span></a>
+          <a class="button button-secondary" data-source-link href="#">View source code</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Offline-first</span>
+          <span>✓ No INTERNET permission</span>
+          <span>✓ Open source</span>
+        </div>
+      </div>
+
+      <div class="phone-wrap" aria-label="Dexter Bot app preview">
+        <div class="glow"></div>
+        <div class="phone">
+          <div class="phone-bar"><span>7:23</span><span>● ◢ ▮</span></div>
+          <div class="app-head"><span class="bot-dot">✹</span><div><strong>DEXTER BOT</strong><small>Tell Dexter what you want the phone to automate.</small></div></div>
+          <div class="prompt-card">
+            <span class="prompt-label">WHAT DO YOU WANT TO AUTOMATE?</span>
+            <p>When my battery drops below 20%, notify me to charge the phone.</p>
+          </div>
+          <button class="mock-button">＋ Build automation</button>
+          <div class="preview-card">
+            <span>WORKFLOW PREVIEW</span>
+            <div><b>WHEN</b> Battery below 20%</div>
+            <div><b>DO</b> Show notification</div>
+          </div>
+          <div class="phone-nav"><span class="active">🤖<small>Bot</small></span><span>⚡<small>Automations</small></span><span>◴<small>History</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats shell">
+      <div><strong>100%</strong><span>on-device workflow parsing</span></div>
+      <div><strong>0</strong><span>cloud AI accounts required</span></div>
+      <div><strong>3</strong><span>core automation trigger types</span></div>
+      <div><strong>v0.1.1</strong><span>current public build</span></div>
+    </section>
+
+    <section id="features" class="section shell">
+      <div class="section-heading">
+        <span class="kicker">AUTOMATION ENGINE</span>
+        <h2>Useful on the phone itself.</h2>
+        <p>Dexter Bot is designed around real Android capabilities instead of pretending every protected setting can be changed silently.</p>
+      </div>
+      <div class="feature-grid">
+        <article><span class="icon">⌁</span><h3>Natural-language builder</h3><p>Write a simple request and Dexter converts supported phrases into a structured workflow you can review before saving.</p></article>
+        <article><span class="icon">⚡</span><h3>Real triggers</h3><p>React to charger connect/disconnect, daily schedules and battery thresholds using Android's own scheduling APIs.</p></article>
+        <article><span class="icon">◎</span><h3>Phone actions</h3><p>Show notifications, vibrate, adjust media volume and open Wi-Fi, Bluetooth or battery-saver settings.</p></article>
+        <article><span class="icon">◴</span><h3>Run history</h3><p>See what ran and when, so automations are inspectable instead of disappearing into the background.</p></article>
+        <article><span class="icon">⏻</span><h3>Survives reboot</h3><p>Saved schedule and battery automations are restored after the phone restarts.</p></article>
+        <article><span class="icon">◇</span><h3>No PC bridge required</h3><p>The automation engine runs on Android. Laptop and web integrations can be added later as optional extensions.</p></article>
+      </div>
+    </section>
+
+    <section class="workflow-section">
+      <div class="shell workflow-layout">
+        <div>
+          <span class="kicker">HOW IT WORKS</span>
+          <h2>WHEN → IF → DO</h2>
+          <p>Dexter Bot is growing toward a visual automation engine. The current build supports direct trigger/action flows and lays the foundation for conditions, repeats and multi-step logic.</p>
+        </div>
+        <div class="flow">
+          <div class="flow-node"><span>WHEN</span><strong>Battery drops below 20%</strong></div>
+          <div class="connector">↓</div>
+          <div class="flow-node muted"><span>IF</span><strong>Automation is enabled</strong></div>
+          <div class="connector">↓</div>
+          <div class="flow-node accent"><span>DO</span><strong>Notify me to charge</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section shell privacy">
+      <div class="privacy-card">
+        <div>
+          <span class="kicker">PRIVACY</span>
+          <h2>No INTERNET permission.</h2>
+          <p>Dexter Bot v0.1.1 parses, stores, schedules and executes its supported workflows locally on your Android device.</p>
+        </div>
+        <div class="manifest">
+          <div><span>POST_NOTIFICATIONS</span><b>Used for automation alerts</b></div>
+          <div><span>VIBRATE</span><b>Used for vibration actions</b></div>
+          <div><span>RECEIVE_BOOT_COMPLETED</span><b>Restores automations after reboot</b></div>
+          <div class="good"><span>INTERNET</span><b>Not requested</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="source" class="section shell source-section">
+      <div>
+        <span class="kicker">OPEN SOURCE</span>
+        <h2>Read it. Build it. Improve it.</h2>
+        <p>The Android source, build instructions and release history live on GitHub. Releases include a downloadable APK for people who just want to install Dexter Bot.</p>
+      </div>
+      <div class="source-actions">
+        <a class="button button-primary" data-apk-link href="#">Download latest APK</a>
+        <a class="button button-secondary" data-source-link href="#">Browse source on GitHub</a>
+        <a class="text-link" data-releases-link href="#">All releases →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <div class="brand"><span class="brand-mark">D</span><span>DEXTER BOT</span></div>
+    <p>Android automation by Black7i77.</p>
+    <p>v0.1.1</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

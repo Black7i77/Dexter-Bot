@@ -1,0 +1,23 @@
+name: Website Check
+
+on:
+  push:
+    paths:
+      - 'website/**'
+      - '.github/workflows/website-check.yml'
+  pull_request:
+    paths:
+      - 'website/**'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required site files
+        run: |
+          test -f website/index.html
+          test -f website/styles.css
+          test -f website/app.js
+          test -f website/config.js
+          grep -q "Dexter Bot" website/index.html
