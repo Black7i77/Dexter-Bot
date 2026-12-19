@@ -80,4 +80,4 @@ If the GitHub repository name changes, edit `website/config.js`.
 
 ## License
 
-See [LICENSE](LICENSE).
+Original code and documentation are [source-available under the Dexter-Bot Non-Commercial Licence 1.0](LICENSE). Free personal and educational use, modification and sharing are permitted for non-commercial purposes with attribution. Commercial use, including resale and internal business use, requires prior written permission. Third-party terms and earlier grants remain in force. [Previous licence](https://github.com/Black7i77/Dexter-Bot/blob/e5cd6b85a56e20e9158946b4a76de988f4519709/LICENSE).
